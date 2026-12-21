@@ -94,36 +94,31 @@
     </div>
   </header>
 
-  <!-- ================= HERO ================= -->
-  <section class="hero" aria-label="Istaknuti projekti">
-    <div class="slide active"><img src="img/hero-1.webp" alt="Montažna hala s industrijskim sekcijskim vratima" fetchpriority="high"></div>
-    <div class="slide"><img src="img/hero-2.webp" alt="Montažni objekt s dvostrukim sekcijskim vratima i ulaznim vratima" loading="lazy"></div>
-    <div class="slide"><img src="img/hero-3.webp" alt="Moderna antracit montažna garaža s prozorima" loading="lazy"></div>
-    <div class="slide"><img src="img/hero-4.webp" alt="Beriko vozni park ispred sjedišta tvrtke" loading="lazy"></div>
-    <div class="slide"><img src="img/hero-5.webp" alt="Montažna garaža za kamper" loading="lazy"></div>
-    <div class="hero-in"><div class="wrap"><div class="hero-txt">
-      <span class="eyebrow">Beriko d.o.o. · Montažni objekti</span>
-      <h1>Vaš objekt, <span>naša briga!</span></h1>
-      <p class="sub"><b>Iz obiteljske radionice do vašeg doma.</b>Tvrtka Beriko već tri desetljeća stvara montažne garaže s dušom – izrađene s pažnjom, iskustvom i povjerenjem koje traje.</p>
-      <div class="ctas">
-        <a href="#" data-ponuda class="btn btn-y">Besplatna ponuda <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="#proizvodi" class="btn btn-w">Naši proizvodi</a>
+  <!-- ================= HERO (original structure) ================= -->
+  <section class="intro" aria-label="Uvod">
+    <div class="wrap">
+      <h1 class="rv-in in">Vaš objekt, naša briga!</h1>
+      <p class="sub">Iz obiteljske radionice do vašeg doma.<br>Tvrtka Beriko već tri desetljeća stvara montažne garaže s dušom – izrađene s pažnjom, iskustvom i povjerenjem koje traje.</p>
+      <div class="hero">
+        <div class="frame">
+          <div class="slide active"><img src="img/hero-1.webp" alt="Montažna hala s industrijskim sekcijskim vratima" fetchpriority="high"></div>
+          <div class="slide"><img src="img/hero-2.webp" alt="Montažni objekt s dvostrukim sekcijskim vratima i ulaznim vratima" loading="lazy"></div>
+          <div class="slide"><img src="img/hero-3.webp" alt="Moderna antracit montažna garaža s prozorima" loading="lazy"></div>
+          <div class="slide"><img src="img/hero-4.webp" style="object-position:50% 62%" alt="Beriko vozni park ispred sjedišta tvrtke" loading="lazy"></div>
+          <div class="slide"><img src="img/hero-5.webp" alt="Montažna garaža za kamper" loading="lazy"></div>
+          <button class="prev" aria-label="Prethodna"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button><button class="next" aria-label="Sljedeća"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <div class="dots"></div>
       </div>
-      <a href="recenzije.html" class="rating"><span class="g"><svg viewBox="0 0 24 24" width="18"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.3h6a5 5 0 0 1-2.2 3.3v2.7h3.5c2.1-1.9 3.3-4.7 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.5-2.7c-1 .7-2.3 1-3.8 1-2.9 0-5.4-2-6.3-4.6H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.7 14a6.6 6.6 0 0 1 0-4.2V7H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3 .6 4.2 1.6l3.1-3.1A11 11 0 0 0 2.1 7l3.6 2.8C6.6 7.3 9.1 5.4 12 5.4z"/></svg></span><span class="st">★★★★★</span> 119 recenzija, 4.9 ocjena</a>
-    </div></div></div>
-    <div class="hero-ui"><div class="wrap">
-      <div style="display:flex;align-items:center"><div class="dots"></div><span class="count">01 / 05</span></div>
-      <div class="arrows"><button class="prev" aria-label="Prethodna"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button><button class="next" aria-label="Sljedeća"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
-    </div></div>
+      <div class="feats">
+        <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span>Izrada u nekoliko dana</div>
+        <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></svg></span>Prilagođeno vašoj mjeri</div>
+        <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></svg></span>Ključ u ruke i garancija</div>
+        <a class="feat" href="recenzije.html"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span>119 recenzija, 4.9 ocjena</a>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 0C360 50 720 58 1080 34 1260 22 1380 14 1440 12V70H0z"/></svg>
   </section>
-
-  <!-- ================= USP ================= -->
-  <section class="usp"><div class="wrap"><div class="grid rv-in">
-    <div class="it"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><span><b>Izrada u nekoliko dana</b></span></div>
-    <div class="it"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></svg></span><span><b>Prilagođeno vašoj mjeri</b></span></div>
-    <div class="it"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></svg></span><span><b>Ključ u ruke i garancija</b></span></div>
-    <div class="it"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span><span><b>119 recenzija, 4.9 ocjena</b></span></div>
-  </div></div></section>
 
   <!-- ================= SALES LETTER ================= -->
   <section class="letter"><div class="narrow prose">
