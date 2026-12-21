@@ -43,9 +43,6 @@ section{padding:100px 0}
 .btn-w:hover{background:#fff;color:var(--blue)}
 .btn svg{width:18px;height:18px}
 
-/* ---------- promo bar ---------- */
-.promo{background:var(--blue-dd);color:#dbe6f7;font-size:.86rem;text-align:center;padding:.55rem 1rem;font-weight:600}
-.promo b{color:var(--yellow)}
 
 /* ---------- nav ---------- */
 .nav{position:sticky;top:0;z-index:80;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid transparent;transition:box-shadow .3s,border-color .3s}
@@ -442,7 +439,7 @@ footer a:hover{color:var(--yellow)}
   .article .cols{grid-template-columns:1fr}
   .pcard{aspect-ratio:4/4.2}
   .fab a{width:52px;height:52px}
-  .promo{font-size:.78rem}
+
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important;animation:none!important}
