@@ -17,3 +17,8 @@ Google Ads tag AW-17494249772 + conversion and StatCounter are kept.
 URLs differ from the old site (e.g. /recenzije -> /recenzije.html,
 /garaze-upit -> /upit-garaze.html). Add redirects on the host so old
 Google links keep working.
+
+BEFORE LAUNCH: every page has <meta name="robots" content="noindex, nofollow">
+so Google ignores the GitHub Pages preview. Change it back to
+"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+(and hvala.html to "noindex, follow") when the site goes live on beriko.com.
